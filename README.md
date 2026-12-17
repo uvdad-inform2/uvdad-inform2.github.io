@@ -1,1 +1,0 @@
-# uvdad-inform2.github.io
